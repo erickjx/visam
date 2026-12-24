@@ -148,7 +148,7 @@ configure: failed program was:
 | #define PACKAGE_TARNAME "visam"
 | #define PACKAGE_VERSION "2.2"
 | #define PACKAGE_STRING "VISAM 2.2"
-| #define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+| #define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 | #define PACKAGE_URL ""
 | #define PACKAGE "visam"
 | #define VERSION "2.2"
@@ -170,7 +170,7 @@ configure: failed program was:
 | #define PACKAGE_TARNAME "visam"
 | #define PACKAGE_VERSION "2.2"
 | #define PACKAGE_STRING "VISAM 2.2"
-| #define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+| #define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 | #define PACKAGE_URL ""
 | #define PACKAGE "visam"
 | #define VERSION "2.2"
@@ -414,7 +414,7 @@ configure: failed program was:
 | #define PACKAGE_TARNAME "visam"
 | #define PACKAGE_VERSION "2.2"
 | #define PACKAGE_STRING "VISAM 2.2"
-| #define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+| #define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 | #define PACKAGE_URL ""
 | #define PACKAGE "visam"
 | #define VERSION "2.2"
@@ -461,7 +461,7 @@ configure: failed program was:
 | #define PACKAGE_TARNAME "visam"
 | #define PACKAGE_VERSION "2.2"
 | #define PACKAGE_STRING "VISAM 2.2"
-| #define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+| #define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 | #define PACKAGE_URL ""
 | #define PACKAGE "visam"
 | #define VERSION "2.2"
@@ -515,7 +515,7 @@ configure: failed program was:
 | #define PACKAGE_TARNAME "visam"
 | #define PACKAGE_VERSION "2.2"
 | #define PACKAGE_STRING "VISAM 2.2"
-| #define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+| #define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 | #define PACKAGE_URL ""
 | #define PACKAGE "visam"
 | #define VERSION "2.2"
@@ -616,7 +616,7 @@ configure: failed program was:
 | #define PACKAGE_TARNAME "visam"
 | #define PACKAGE_VERSION "2.2"
 | #define PACKAGE_STRING "VISAM 2.2"
-| #define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+| #define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 | #define PACKAGE_URL ""
 | #define PACKAGE "visam"
 | #define VERSION "2.2"
@@ -710,7 +710,7 @@ configure: failed program was:
 | #define PACKAGE_TARNAME "visam"
 | #define PACKAGE_VERSION "2.2"
 | #define PACKAGE_STRING "VISAM 2.2"
-| #define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+| #define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 | #define PACKAGE_URL ""
 | #define PACKAGE "visam"
 | #define VERSION "2.2"
@@ -1035,7 +1035,7 @@ OBJEXT='o'
 OTOOL64=''
 OTOOL=''
 PACKAGE='visam'
-PACKAGE_BUGREPORT='visam-list@lists.sourceforge.net'
+PACKAGE_BUGREPORT='https://github.com/erickjx/visam/issues'
 PACKAGE_NAME='VISAM'
 PACKAGE_STRING='VISAM 2.2'
 PACKAGE_TARNAME='visam'
@@ -1107,7 +1107,7 @@ target_alias=''
 #define PACKAGE_TARNAME "visam"
 #define PACKAGE_VERSION "2.2"
 #define PACKAGE_STRING "VISAM 2.2"
-#define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+#define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 #define PACKAGE_URL ""
 #define PACKAGE "visam"
 #define VERSION "2.2"

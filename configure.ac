@@ -26,7 +26,7 @@ AC_PREREQ(2.61)
 
 AC_INIT([VISAM],
 	[2.2],
-	[visam-list@lists.sourceforge.net],
+	[https://github.com/erickjx/visam/issues],
 	[visam])
 AC_CONFIG_HEADERS([config.h])
 AC_CONFIG_TESTDIR([tests])

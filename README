@@ -16,6 +16,14 @@ See COPYING and COPYING.LIB for details.
 
 See AUTHORS for the author of each file.
 
+Based on published on page:
+
+https://www.arnoldtrembley.com/GnuCOBOL.htm
+
+V-ISAM 2.2 package from Ron Norman for GnuCOBOL (2024-03-11) with support for IBM C-ISAM indexed files:
+
+https://www.arnoldtrembley.com/visam-2.2-2024-03-11.tar.Z
+
 Requirements
 ============
 

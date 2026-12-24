@@ -5,3 +5,5 @@
   it. Also major code restructure.
 
 * Cobol-IT <support@cobol-it.com> debug indexed variable size record
+
+* Renamed to V-ISAM 2.2 package from Ron Norman for GnuCOBOL (2024-03-11) with support for IBM C-ISAM indexed files.

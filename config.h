@@ -131,7 +131,7 @@
 #define PACKAGE "visam"
 
 /* Define to the address where bug reports for this package should be sent. */
-#define PACKAGE_BUGREPORT "visam-list@lists.sourceforge.net"
+#define PACKAGE_BUGREPORT "https://github.com/erickjx/visam/issues"
 
 /* Define to the full name of this package. */
 #define PACKAGE_NAME "VISAM"

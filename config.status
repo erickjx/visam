@@ -425,7 +425,7 @@ $config_headers
 Configuration commands:
 $config_commands
 
-Report bugs to <visam-list@lists.sourceforge.net>."
+Report bugs to <https://github.com/erickjx/visam/issues>."
 
 ac_cs_config="'--enable-cisamcompat' '--without-lfs64' '--disable-shared' '--enable-logging' 'CC=cc' 'CFLAGS=-Dunix -DREDHAT6 -DdBit64 -m64 -O -fpic -w -g'"
 ac_cs_version="\
@@ -1044,7 +1044,7 @@ S["program_transform_name"]="s,x,x,"
 S["prefix"]="/usr/local"
 S["exec_prefix"]="${prefix}"
 S["PACKAGE_URL"]=""
-S["PACKAGE_BUGREPORT"]="visam-list@lists.sourceforge.net"
+S["PACKAGE_BUGREPORT"]="https://github.com/erickjx/visam/issues"
 S["PACKAGE_STRING"]="VISAM 2.2"
 S["PACKAGE_VERSION"]="2.2"
 S["PACKAGE_TARNAME"]="visam"
@@ -1096,7 +1096,7 @@ D["PACKAGE_NAME"]=" \"VISAM\""
 D["PACKAGE_TARNAME"]=" \"visam\""
 D["PACKAGE_VERSION"]=" \"2.2\""
 D["PACKAGE_STRING"]=" \"VISAM 2.2\""
-D["PACKAGE_BUGREPORT"]=" \"visam-list@lists.sourceforge.net\""
+D["PACKAGE_BUGREPORT"]=" \"https://github.com/erickjx/visam/issues\""
 D["PACKAGE_URL"]=" \"\""
 D["PACKAGE"]=" \"visam\""
 D["VERSION"]=" \"2.2\""
